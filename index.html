@@ -2,20 +2,44 @@
 <html lang="id">
 <head>
   <meta charset="UTF-8">
-  <!-- WAJIB untuk responsive: lebar halaman mengikuti lebar layar perangkat -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="(deskripsi singkat website)">
-  <title>Portfolio | Rayhan Jhody Ramadhan Juliansah</title>
+  <meta name="description" content="Portfolio pribadi Rayhan Jhody Ramadhan Juliansah...">
+  <title>Portfolio | Rayhan Jhody</title>
+  <link rel="icon" href="img/favicon.png" type="image/png">
   <link rel="stylesheet" href="css/style.css">
-  
 </head>
 
-<body>
+<header class="navbar">
+  <a href="#hero" class="nav-logo">Rayhan<span>.</span></a>
+  <input type="checkbox" id="menu-toggle" class="menu-toggle">
+  <label for="menu-toggle" class="menu-icon" aria-label="Buka menu">&#9776;</label>
+  <nav class="nav-menu" aria-label="Navigasi Utama">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
 
-  <!-- <header> = bagian kepala halaman, berisi logo dan navigasi -->
-  <header class="navbar">
-    <a href="#hero" class="nav-logo">Portfolio</a>
-    
-</body>
-  
-</html>
+  <main>
+
+    <!-- 1. HERO -->
+    <section id="hero" class="hero">
+      <hgroup>
+        <p>Halo, saya</p>
+        <h1>Rayhan Jhody Ramadhan Juliansah</h1>
+        <p>Mahasiswa S1 Teknik Informatika Universitas Pasundan yang antusias mempelajari pengembangan web front-end dan rekayasa perangkat lunak.</p>
+      </hgroup>
+      <a href="#projects">Lihat Karya</a>
+      <figure>
+        <img src="img/hero.webp" alt="Foto profil Rayhan Jhody Ramadhan Juliansah">
+      </figure>
+    </section>
+
+<!-- 2. ABOUT -->
+    <section id="about" class="about">
+      <h2>About</h2>
+      <p>Saya adalah mahasiswa semester pertama Program Studi Teknik Informatika di Universitas Pasundan, Bandung. Sebelumnya saya menempuh pendidikan menengah atas di MAN Kota Cimahi pada jurusan IPA.</p>
+      <p>Saat ini saya fokus mendalami dasar-dasar pemrograman web menggunakan HTML5 semantik dan CSS3, pengelolaan versi kode melalui Git &amp; GitHub, serta perancangan basis data relasional.</p>
+      <p>Tujuan saya ke depan adalah terus mengasah kemampuan membangun antarmuka web yang bersih, responsif, dan terstruktur sebagai bekal berkarier di bidang Rekayasa Perangkat Lunak.</p>
+    </section>
