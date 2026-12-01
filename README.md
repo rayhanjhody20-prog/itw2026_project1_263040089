@@ -34,7 +34,7 @@ Website portofolio pribadi berbasis *single-page* yang dibangun menggunakan HTML
   - Body Text: `Plus Jakarta Sans`
 
 ## Kredit Aset
-- **Foto Profil & Gambar Karya:** Dokumentasi pribadi dan tangkapan layar proyek praktikum (`hero.webp`, `project1.webp`, `project2.webp`, `project3.webp`).
+- **Foto Profil, Karya, & Favicon:** Dokumentasi pribadi, tangkapan layar proyek praktikum, dan ikon tab browser (`hero.webp`, `project1.webp`, `project2.webp`, `project3.webp`, `favicon.png`).
 - **Font:** Google Fonts (`Outfit` & `Plus Jakarta Sans`).
 
 ## AI Log (Catatan Penggunaan AI)
@@ -42,3 +42,4 @@ Website portofolio pribadi berbasis *single-page* yang dibangun menggunakan HTML
 | :--- | :--- | :--- | :--- |
 | 27 Nov 2026 | Gemini | Memahami struktur folder tugas besar, alur Git/GitHub Pages, dan setup workspace di Spck Editor | Setup Repository |
 | 30 Nov 2026 | Gemini | Penyusunan dokumentasi README, pemilihan palet warna baru, dan penyesuaian tipografi | Dokumentasi & Desain |
+| 01 Des 2026 | Gemini | Pengecekan struktur HTML5 semantik, perbaikan tag `<body>`, dan penyesuaian tautan kontak | `index.html` |
