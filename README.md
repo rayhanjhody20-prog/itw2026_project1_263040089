@@ -1,45 +1,65 @@
 # Project 1 — Personal Portfolio Website
 
-Tugas Besar 1 Mata Kuliah **Internet dan Teknologi Web (IF25W0107)** Tahun Akademik 2026/2027.
+Tugas Besar 1 Mata Kuliah **Internet dan Teknologi Web (IF25W0107)**, Tahun Akademik 2026/2027.
 
-## Identitas Mahasiswa
-- **Nama:** Rayhan Jhody Ramadhan Juliansah
-- **NIM:** 263040089
-- **Kelas:** B
-- **Program Studi:** Teknik Informatika — Universitas Pasundan
+- Nama : Rayhan Jhody Ramadhan Juliansah
+- NIM : 263040089
+- Kelas : B
+- Program Studi : Teknik Informatika, Universitas Pasundan
+- Live : https://rayhanjhody20-prog.github.io/itw2026_project1_263040089/
 
-## Tautan Website (Live Demo)
-- **GitHub Pages:** https://rayhanjhody20-prog.github.io/itw2026_project1_263040089/
+## Deskripsi
 
-## Deskripsi Proyek
-Website portofolio pribadi berbasis *single-page* yang dibangun menggunakan HTML5 semantik dan CSS3 murni (tanpa JavaScript maupun framework CSS) dengan navigasi responsif (*mobile-first*).
+Website portofolio pribadi berbentuk *single page* yang dibangun dengan HTML5 semantik dan CSS3 murni, tanpa JavaScript maupun framework CSS. Navigasi bersifat sticky dan berubah menjadi hamburger menu di layar kecil (mobile-first).
 
-### Struktur Halaman (Sections)
-1. **Hero:** Perkenalan diri, tagline singkat, tombol ajakan melihat karya, dan foto profil.
-2. **About:** Latar belakang pendidikan sebagai mahasiswa Teknik Informatika, minat di bidang pengembangan web, serta tujuan karier.
-3. **Skills:** Daftar 4 keahlian utama yang dikuasai dan sedang didalami beserta penjelasannya.
-4. **Projects:** Galeri 3 karya/latihan praktikum pilihan lengkap dengan pratinjau gambar, deskripsi, dan tautan proyek.
-5. **Contact:** Formulir pesan statis serta informasi kontak langsung (email dan tautan media sosial/GitHub).
+Struktur section:
 
-## Desain & Tipografi
-- **Palet Warna (Tema Dark Slate & Emerald):**
-  - Primary Color: `#0F172A` (Judul utama, tombol utama, & footer)
-  - Accent Color: `#10B981` (Sorotan teks, efek hover, & aksen visual)
-  - Background Main: `#F8FAFC` (Latar belakang utama halaman)
-  - Background Alt: `#E2E8F0` (Latar belakang section selang-seling: Skills & Contact)
-  - Card & Navbar Surface: `#FFFFFF` (Latar kartu & header navigasi)
-  - Text Body: `#334155` (Teks paragraf & menu navigasi)
-- **Tipografi (Google Fonts):**
-  - Heading & Logo: `Outfit`
-  - Body Text: `Plus Jakarta Sans`
+1. **Hero:** perkenalan diri, tagline singkat, tombol menuju karya, dan foto profil.
+2. **About:** latar belakang pendidikan, minat di pengembangan web, dan tujuan karier.
+3. **Skills:** empat keahlian utama beserta penjelasannya.
+4. **Projects:** tiga karya praktikum lengkap dengan gambar, deskripsi, dan tautan.
+5. **Contact:** formulir pesan (nama, email, pesan) serta email dan tautan media sosial.
+
+## Desain
+
+### Palet warna
+
+Palet dibuat agar menyatu dengan dua aset utama: logo "R" yang bernuansa biru-navy dan foto profil yang didominasi merah. Karena itu tema memakai keluarga biru, dan merah cukup muncul dari foto saja.
+
+| Peran | Warna | Dipakai untuk | Alasan |
+| :--- | :--- | :--- | :--- |
+| Primary | `#0F172A` | Judul utama, tombol utama, footer | Navy gelap yang senada dengan latar logo dan memberi kontras tinggi pada teks |
+| Accent | `#2563EB` | Sorotan teks, tautan, efek hover | Biru yang mengikuti warna logo; kontrasnya terhadap putih sekitar 5:1 sehingga terbaca jelas |
+| Highlight | `#22D3EE` | Aksen pada latar gelap (footer, hover tombol) | Cyan dari efek cahaya logo; hanya dipakai di atas latar gelap agar tidak sulit dibaca |
+| Background Main | `#F8FAFC` | Latar utama halaman | Putih lembut yang tidak menyilaukan dan memberi ruang napas |
+| Background Alt | `#E2E8F0` | Latar section selang-seling (Skills, Contact) | Abu kebiruan netral yang memisahkan section tanpa warna baru |
+| Surface | `#FFFFFF` | Kartu dan navbar | Membuat kartu terangkat dari latar |
+| Text Body | `#334155` | Paragraf dan menu | Abu gelap kebiruan, nyaman dibaca lama dan kontras baik di latar terang |
+
+Warna sebelumnya (hijau emerald `#10B981`) diganti karena tidak selaras dengan logo biru maupun foto merah, dan kontrasnya terhadap latar putih terlalu rendah untuk teks. Semua warna disimpan sebagai CSS Variables di `:root`, sehingga perubahan palet cukup dilakukan di satu tempat.
+
+### Tipografi (Google Fonts)
+
+- **Outfit** untuk heading dan logo: bentuknya geometris dan tegas, cocok untuk kesan modern dan teknis yang selaras dengan logo.
+- **Plus Jakarta Sans** untuk teks isi: mudah dibaca di layar kecil dan terasa ramah untuk paragraf panjang.
 
 ## Kredit Aset
-- **Foto Profil, Karya, & Favicon:** Dokumentasi pribadi, tangkapan layar proyek praktikum, dan ikon tab browser (`hero.webp`, `project1.webp`, `project2.webp`, `project3.webp`, `favicon.png`).
-- **Font:** Google Fonts (`Outfit` & `Plus Jakarta Sans`).
 
-## AI Log (Catatan Penggunaan AI)
-| Tanggal | Tools | Tujuan / Topik | Bagian Terkait |
+- **Foto profil (`hero.webp`):** dokumentasi pribadi.
+- **Gambar proyek (`project1.webp`, `project2.webp`, `project3.webp`):** tangkapan layar hasil praktikum sendiri.
+- **Logo dan favicon (`favicon.png`):** logo "R" bergaya sirkuit, dibuat dengan bantuan Gemini (image generation), dipakai sebagai identitas pribadi.
+- **Font:** Google Fonts (Outfit dan Plus Jakarta Sans).
+
+## AI Log
+
+| Tanggal | Tool | Untuk apa | Yang saya ambil |
 | :--- | :--- | :--- | :--- |
-| 27 Nov 2026 | Gemini | Memahami struktur folder tugas besar, alur Git/GitHub Pages, dan setup workspace di Spck Editor | Setup Repository |
-| 30 Nov 2026 | Gemini | Penyusunan dokumentasi README, pemilihan palet warna baru, dan penyesuaian tipografi | Dokumentasi & Desain |
-| 01 Des 2026 | Gemini | Pengecekan struktur HTML5 semantik, perbaikan tag `<body>`, dan penyesuaian tautan kontak | `index.html` |
+| 2026-11-27 | Gemini | Memahami struktur folder tugas besar, alur Git/GitHub Pages, dan setup workspace di Spck Editor | Penjelasan konsep dan langkah setup, tidak ada kode |
+| 2026-11-30 | Gemini | Penyusunan dokumentasi README, ide palet warna awal, dan pilihan tipografi | Ide struktur README, palet, dan pasangan font; saya sesuaikan sendiri |
+| 2026-12-01 | Gemini | Pengecekan struktur HTML5 semantik, perbaikan tag `<body>`, dan tautan kontak | Saran perbaikan, saya tulis ulang sendiri di `index.html` |
+| 2026-12-06 | Gemini | Pembuatan aset logo inisial "R" bergaya sirkuit biru-navy untuk favicon dan identitas visual | Hasil gambar logo yang saya simpan dan sesuaikan ukurannya sebagai `favicon.png` |
+| 2026-12-08 | Claude | Konsultasi pemilihan ulang palet agar selaras dengan logo biru dan foto merah, serta perapian README | Pilihan warna dan alasannya, lalu saya terapkan sendiri lewat CSS Variables |
+
+## Bonus yang Diklaim
+
+(Isi hanya bonus yang benar-benar sudah ada di kodemu, lengkap dengan lokasinya. Contoh:)
