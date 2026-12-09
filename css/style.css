@@ -11,3 +11,41 @@
   --font-head: "Outfit", sans-serif;
   --font-body: "Plus Jakarta Sans", sans-serif;
 }
+
+/* ===== 2. Dasar ===== */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 70px;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  line-height: 1.7;
+  color: var(--text);
+  background: var(--bg-main);
+}
+
+h1, h2, h3 {
+  font-family: var(--font-head);
+  color: var(--primary);
+  line-height: 1.2;
+  margin: 0 0 0.75rem;
+}
+
+p {
+  margin: 0 0 1rem;
+}
+
+a {
+  color: var(--accent);
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
