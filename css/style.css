@@ -1,0 +1,13 @@
+/* ===== 1. Variabel warna & font (README) ===== */
+:root {
+  --primary: #0F172A;
+  --accent: #2563EB;
+  --highlight: #22D3EE;   /* hanya di atas latar gelap */
+  --bg-main: #F8FAFC;
+  --bg-alt: #E2E8F0;
+  --surface: #FFFFFF;
+  --text: #334155;
+
+  --font-head: "Outfit", sans-serif;
+  --font-body: "Plus Jakarta Sans", sans-serif;
+}
