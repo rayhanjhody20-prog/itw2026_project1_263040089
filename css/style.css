@@ -109,3 +109,18 @@ img {
 .nav-menu a:hover {
   color: var(--accent);
 }
+
+/* ===== 4. Section ===== */
+section {
+  padding: 3.5rem 1.25rem;
+}
+
+section h2 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.skills,
+.contact {
+  background: var(--bg-alt);
+}
