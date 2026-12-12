@@ -124,3 +124,24 @@ section h2 {
 .contact {
   background: var(--bg-alt);
 }
+
+/* ===== 5. Tombol ===== */
+.hero > a,
+button {
+  display: inline-block;
+  padding: 0.8rem 1.6rem;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--surface);
+  background: var(--primary);
+  border: none;
+  border-radius: 999px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.hero > a:hover,
+button:hover {
+  color: var(--highlight);
+}
