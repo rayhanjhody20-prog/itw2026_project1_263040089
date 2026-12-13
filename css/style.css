@@ -145,3 +145,36 @@ button {
 button:hover {
   color: var(--highlight);
 }
+
+/* ===== 6. Hero ===== */
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 1.5rem;
+}
+
+.hero figure {
+  order: -1;            /* foto tampil paling atas */
+  margin: 0;
+}
+
+.hero img {
+  width: 220px;
+  height: 220px;
+  object-fit: cover;
+  object-position: center 15%;
+  border-radius: 50%;
+  border: 4px solid var(--surface);
+}
+
+.hero hgroup p:first-child {
+  margin: 0;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.hero h1 {
+  font-size: 2.2rem;
+}
