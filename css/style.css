@@ -178,3 +178,75 @@ button:hover {
 .hero h1 {
   font-size: 2.2rem;
 }
+
+/* ===== 7. Skills & Projects (kartu: otomatis turun baris) ===== */
+.skills ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.skills li {
+  flex: 1 1 220px;
+  padding: 1.5rem;
+  background: var(--surface);
+  border-top: 4px solid var(--accent);
+  border-radius: 12px;
+}
+
+.skills li p {
+  margin: 0;
+}
+
+.projects {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.projects h2 {
+  width: 100%;
+  margin-bottom: 0;
+}
+
+.projects article {
+  flex: 1 1 220px;
+  display: flex;
+  flex-direction: column;
+  background: var(--surface);
+  border: 1px solid var(--bg-alt);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.projects img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  object-position: top;
+}
+
+.projects article h3,
+.projects article p,
+.projects article a {
+  margin: 0;
+  padding: 0 1.25rem;
+}
+
+.projects article h3 {
+  padding-top: 1.25rem;
+  padding-bottom: 0.5rem;
+}
+
+.projects article p {
+  padding-bottom: 1rem;
+}
+
+.projects article a {
+  margin-top: auto;      /* tautan selalu di dasar kartu */
+  padding-bottom: 1.25rem;
+  font-weight: 600;
+}
