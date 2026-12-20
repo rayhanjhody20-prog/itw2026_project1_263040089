@@ -306,3 +306,39 @@ footer {
 footer p {
   margin: 0;
 }
+
+/* ===== 10. Layar lebar (>= 900px) ===== */
+@media (min-width: 900px) {
+  .navbar {
+    padding: 0.75rem 10%;
+  }
+  
+  .menu-icon {
+    display: none;
+  }
+  
+  .nav-menu {
+    display: flex;
+    flex-direction: row;
+    gap: 1.75rem;
+    width: auto;
+  }
+  
+  .nav-menu a {
+    padding: 0;
+    border-bottom: none;
+  }
+  
+  section {
+    padding: 4.5rem 10%;
+  }
+  
+  .hero img {
+    width: 280px;
+    height: 280px;
+  }
+  
+  .hero h1 {
+    font-size: 3rem;
+  }
+}
