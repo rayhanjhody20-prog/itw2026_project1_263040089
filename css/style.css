@@ -293,3 +293,16 @@ button:hover {
   margin-top: 1.5rem;
   font-style: normal;
 }
+
+/* ===== 9. Footer (latar gelap, cyan boleh) ===== */
+footer {
+  padding: 1.5rem;
+  text-align: center;
+  color: var(--bg-alt);
+  background: var(--primary);
+  border-top: 4px solid var(--highlight);
+}
+
+footer p {
+  margin: 0;
+}
