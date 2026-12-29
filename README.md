@@ -60,6 +60,3 @@ Warna sebelumnya (hijau emerald `#10B981`) diganti karena tidak selaras dengan l
 | 2026-12-06 | Gemini | Pembuatan aset logo inisial "R" bergaya sirkuit biru-navy untuk favicon dan identitas visual | Hasil gambar logo yang saya simpan dan sesuaikan ukurannya sebagai `favicon.png` |
 | 2026-12-08 | Claude | Konsultasi pemilihan ulang palet agar selaras dengan logo biru dan foto merah, serta perapian README | Pilihan warna dan alasannya, lalu saya terapkan sendiri lewat CSS Variables |
 
-## Bonus yang Diklaim
-
-(Isi hanya bonus yang benar-benar sudah ada di kodemu, lengkap dengan lokasinya. Contoh:)
