@@ -181,8 +181,8 @@ button:hover {
 
 /* ===== 7. Skills & Projects (kartu: otomatis turun baris) ===== */
 .skills ul {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
   gap: 1rem;
   margin: 0;
   padding: 0;
